@@ -51,13 +51,13 @@ Antes de comenzar, asegúrate de tener instalados los siguientes requisitos:
 
 ### Backend (Laravel)
 
-1. **Clona el repositorio:**
+**Clona el repositorio:**
+Si aún no has clonado el repositorio, usa el siguiente comando:
 
-   Si aún no has clonado el repositorio, usa el siguiente comando:
-
-   ```bash
-   git clone <URL_DEL_REPOSITORIO>
-   cd <directorio_del_proyecto>
+```bash
+git clone <URL_DEL_REPOSITORIO>
+cd <directorio_del_proyecto>
+ ```
 
 Instala las dependencias de Laravel:
 

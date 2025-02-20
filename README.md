@@ -1,17 +1,16 @@
-# Tienda Online - Prueba Técnica
+# Tienda Online
 
-Este proyecto es una prueba técnica que implementa una tienda online básica utilizando **Laravel 7** para el backend y **Angular 16.2.16** para el frontend, con **MySQL 5+** como base de datos. A continuación, se detallan los pasos para ejecutar el proyecto, las tecnologías utilizadas y las implementaciones realizadas.
+Este proyecto implementa una tienda online básica utilizando **Laravel 7** para el backend y **Angular 16.2.16** para el frontend, con **MySQL 5+** como base de datos. A continuación, se detallan los pasos para ejecutar el proyecto, las tecnologías utilizadas y las implementaciones realizadas.
 
 ---
 
-## Puntos de la Prueba Técnica Cumplidos
+## Puntos Cumplidos
 
 1. **CRUD de productos.**
 2. **Carrito de compras.**
 3. **Login y Perfiles de usuarios.**
 4. **Interfaz de usuario.**
 5. **Laravel 7 y MySQL 5+.**
-6. **Utilización de Git para el control de versiones y documentación del código.**
 
 ---
 
